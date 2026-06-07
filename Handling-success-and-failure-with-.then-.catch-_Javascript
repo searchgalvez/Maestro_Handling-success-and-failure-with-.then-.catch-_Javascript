@@ -1,0 +1,12 @@
+console.log("Mission start");
+
+fetch("https://jsonplaceholder.typicode.com/posts/1")
+  .then(function() {
+    console.log("Mission success");
+    throw new Error("Enemy ambush");
+  })
+  .catch(function() {
+    console.log("Mission recovered");
+  });
+
+console.log("Mission continues");
